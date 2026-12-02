@@ -3,7 +3,14 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1">
-<title>Day One, Last Day Taster - Move-In &amp; Move-Out Condition Record | Beneath the Surface by The Snag Tag</title>
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#16243F">
+<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Move Check">
+<title>Rental Move-In & Move-Out Condition Record - Free Taster | Beneath the Surface by The Snag Tag</title>
 <meta name="description" content="8 real move-in and move-out checks for tenants, landlords and buyers: condition report, time-stamped photos, meters, keys, deposit and the final walk-through. Free, 5 minutes, no signup - from The Snag Tag.">
 <style>
 :root{
@@ -186,7 +193,7 @@ body[data-mode="dark"] .hook-badge{color:#8CB4E6}
     <span class="topbar-logo"><svg viewBox="0 0 24 24" fill="none" stroke="#BFD2F8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><circle cx="10" cy="15" r="2"/><path d="M12 15h4v2"/></svg></span>
     <div>
       <div class="topbar-name">Beneath the <span>Surface</span></div>
-      <div class="topbar-sub">by The Snag Tag &middot; Day One, Last Day Taster</div>
+      <div class="topbar-sub">by The Snag Tag &middot; Rental Move-In & Move-Out Condition Record Taster</div>
     </div>
   </div>
   <div class="topbar-tools">
@@ -205,7 +212,7 @@ body[data-mode="dark"] .hook-badge{color:#8CB4E6}
     <div class="hook">
       <span class="hook-badge">🔑 For tenants, landlords and buyers</span>
       <h1>Record it on day one. <em>Prove it on the last day.</em></h1>
-      <p class="lede">Real points, pulled from Day One, Last Day, the Full Edition by The Snag Tag. Condition reports, time-stamped photos, meters, keys and the final walk-through. No signup, no scare tactics.</p>
+      <p class="lede">Real points, pulled from Rental Move-In & Move-Out Condition Record, the Full Edition by The Snag Tag. Condition reports, time-stamped photos, meters, keys and the final walk-through. No signup, no scare tactics.</p>
       <div class="hook-facts">
         <div class="hook-fact"><div class="n">8</div><div class="t">real checks</div></div>
         <div class="hook-fact"><div class="n">~5</div><div class="t">minutes</div></div>
@@ -249,7 +256,7 @@ body[data-mode="dark"] .hook-badge{color:#8CB4E6}
 
   <section class="screen" id="screen-result">
     <div class="result-head">
-      <div class="kicker">Your Day One, Last Day Taster</div>
+      <div class="kicker">Your Rental Move-In & Move-Out Condition Record Taster</div>
       <h1 id="resultHeadline">Here's what you found</h1>
     </div>
 
@@ -281,8 +288,10 @@ body[data-mode="dark"] .hook-badge{color:#8CB4E6}
         <h4>Today's check opened part of the picture. Here's what's still closed:</h4>
         <ul id="bridgeStillList"></ul>
       </div>
-      <a class="btn btn-primary" id="proBtn" href="#" target="_blank" rel="noopener">Open Day One, Last Day - Full Edition &rarr;</a>
+      <a class="btn btn-primary" id="proBtn" href="#" target="_blank" rel="noopener">Open Rental Move-In & Move-Out Condition Record - Full Edition &rarr;</a>
       <div class="note">One-time purchase. Works offline, on any device, no subscription.</div>
+      <a class="btn btn-ghost" id="mapsBtn" href="https://snagtag.gumroad.com/l/snag-maps" target="_blank" rel="noopener" style="margin-top:12px;background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.25);color:#fff">Want every hidden spot in one app? See Snag Maps &rarr;</a>
+      <div class="note">Snag Maps: all 12 Beneath the Surface topics as tappable house maps, in one app.</div>
       <button class="btn btn-ghost" id="saveResultsBtn" type="button" style="margin-top:12px;background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.25);color:#fff">Not ready yet? Save my results instead &rarr;</button>
       <div class="note">Downloads a copy of exactly what you found today, free, no email needed. Nothing here disappears, but nothing reminds you either, so keep it somewhere you'll see it.</div>
     </div>
@@ -318,7 +327,7 @@ const PRODUCTS = {
         "how": "Take your list of agreed repairs to the final walk-through. Check each one in person and ask for the invoices.",
         "standard": "US CFPB: before closing, inspect the home and make sure it is acceptable and any agreed repairs have been completed.",
         "tip": "Photograph each finished repair next to your list, so you have a dated record.",
-        "src": "Source: Beneath the Surface - Move-In / Move-Out, Master Check (Agreed repairs) · CFPB"
+        "src": "Source: Rental Move-In & Move-Out Condition Record (Full Edition), Trail Point (Agreed repairs) · CFPB"
       },
       {
         "zone": "Inclusions",
@@ -331,7 +340,7 @@ const PRODUCTS = {
         "how": "Take the list of included items. Check each is present, switch appliances on, run taps, open and close doors and windows.",
         "standard": "US CFPB: inspect the home and make sure it is acceptable before closing. Checking inclusions against the contract: professional practice.",
         "tip": "Check the garage, shed and loft too. Included items are sometimes left, or removed, there.",
-        "src": "Source: Beneath the Surface - Move-In / Move-Out, Master Check (Included items) · CFPB · Professional practice"
+        "src": "Source: Rental Move-In & Move-Out Condition Record (Full Edition), Trail Point (Included items) · CFPB · Professional practice"
       },
       {
         "zone": "Safety",
@@ -344,7 +353,7 @@ const PRODUCTS = {
         "how": "Press the test button on each alarm (with permission). Note any missing or silent alarms and ask for them to be fixed or plan to replace them.",
         "standard": "NFPA: test all smoke alarms at least once a month.",
         "tip": "Count the alarms as you go. It's a quick number to compare with the house plan.",
-        "src": "Source: Beneath the Surface - Move-In / Move-Out, Master Check (Smoke alarms working) · NFPA"
+        "src": "Source: Rental Move-In & Move-Out Condition Record (Full Edition), Trail Point (Smoke alarms working) · NFPA"
       },
       {
         "zone": "Services",
@@ -357,7 +366,7 @@ const PRODUCTS = {
         "how": "Ask the seller or agent to show you the water shut-off, the gas emergency control valve and the electrical panel. Photograph each one.",
         "standard": "Gas Safe Register: if you smell gas, turn off the emergency control valve (unless in a basement or cellar). Knowing where the water shut-off is: professional practice.",
         "tip": "Label each one with a tag the day you move in.",
-        "src": "Source: Beneath the Surface - Move-In / Move-Out, Master Check (Water shut-off and gas valve) · Gas Safe Register · Professional practice"
+        "src": "Source: Rental Move-In & Move-Out Condition Record (Full Edition), Trail Point (Water shut-off and gas valve) · Gas Safe Register · Professional practice"
       },
       {
         "zone": "Handover",
@@ -370,7 +379,7 @@ const PRODUCTS = {
         "how": "List every door, window, garage and gate key, remote and code. Ask for manuals and warranties for included appliances.",
         "standard": "Agreeing a full handover list: professional practice.",
         "tip": "Test every key in its lock on the day. A key that doesn't turn is easy to spot then.",
-        "src": "Source: Beneath the Surface - Move-In / Move-Out, Master Check (Keys counted) · Professional practice"
+        "src": "Source: Rental Move-In & Move-Out Condition Record (Full Edition), Trail Point (Keys counted) · Professional practice"
       },
       {
         "zone": "Evidence",
@@ -383,7 +392,7 @@ const PRODUCTS = {
         "how": "Walk every room in the same order. Take a wide photo from the doorway and close-ups of any marks, with the camera time stamp on.",
         "standard": "NSW Government (rental condition reports): take photos with time stamps to show when images were taken. The same method works for buyers.",
         "tip": "Use video as well as photos. Say the room name as you go in.",
-        "src": "Source: Beneath the Surface - Move-In / Move-Out, Handover Sweep · NSW Condition reports"
+        "src": "Source: Rental Move-In & Move-Out Condition Record (Full Edition), Handover Sweep · NSW Condition reports"
       },
       {
         "zone": "Meters",
@@ -396,7 +405,7 @@ const PRODUCTS = {
         "how": "Find the electricity, gas and water meters. Photograph each reading with the date and time visible, and send them to your suppliers.",
         "standard": "MoneyHelper (UK): take photos of the meters so you are only charged for the energy you use. The same method works for buyers.",
         "tip": "Photograph the meter serial number too, so there's no mix-up.",
-        "src": "Source: Beneath the Surface - Move-In / Move-Out, Keys & Meters · MoneyHelper Moving checklist"
+        "src": "Source: Rental Move-In & Move-Out Condition Record (Full Edition), Keys & Meters · MoneyHelper Moving checklist"
       },
       {
         "zone": "Changes",
@@ -409,7 +418,7 @@ const PRODUCTS = {
         "how": "Compare the home with your viewing photos. Look for new wall damage, floor marks, missing fittings, leaks and anything not working.",
         "standard": "US CFPB: inspect the home and make sure it is acceptable before closing.",
         "tip": "Look where large furniture stood. Marks and damage often hide there.",
-        "src": "Source: Beneath the Surface - Move-In / Move-Out, Master Check (Agreed repairs) · CFPB"
+        "src": "Source: Rental Move-In & Move-Out Condition Record (Full Edition), Trail Point (Agreed repairs) · CFPB"
       }
     ]
   },
@@ -430,7 +439,7 @@ const PRODUCTS = {
         "how": "Check the inventory or check-in report against the property at move-in. Ask for anything wrong to be corrected, sign it only when it is accurate, and keep your own copy.",
         "standard": "MoneyHelper and Shelter England (UK): check the inventory against the property on moving day, ask for it to be corrected before you sign, sign and date it only when it is accurate, and keep a copy.",
         "tip": "Save a photo of every signed page on your phone as well.",
-        "src": "Source: Beneath the Surface - Move-In / Move-Out, Master Check (Inventory received) · MoneyHelper Moving checklist · Shelter Inventory"
+        "src": "Source: Rental Move-In & Move-Out Condition Record (Full Edition), Trail Point (Inventory received) · MoneyHelper Moving checklist · Shelter Inventory"
       },
       {
         "zone": "Photos",
@@ -443,7 +452,7 @@ const PRODUCTS = {
         "how": "Take a wide photo of every room and close-ups of every mark, stain or fault, with the camera time stamp on. Keep them somewhere safe.",
         "standard": "NSW Government: take photos to go with the condition report, making sure to include time stamps to show when images were taken.",
         "tip": "Put a newspaper or your phone's clock in one photo per room for an extra date check.",
-        "src": "Source: Beneath the Surface - Move-In / Move-Out, Master Check (Time-stamped photos) · NSW Condition reports"
+        "src": "Source: Rental Move-In & Move-Out Condition Record (Full Edition), Trail Point (Time-stamped photos) · NSW Condition reports"
       },
       {
         "zone": "Deadline",
@@ -456,7 +465,7 @@ const PRODUCTS = {
         "how": "Add your comments and photos to the report and return it within the local deadline. Keep a copy of what you sent and when.",
         "standard": "NSW Government: tenants should return one completed copy to the landlord or agent within seven days of moving in, and keep the other copy. Deadlines differ elsewhere.",
         "tip": "Send it by email so you have a dated record of sending it.",
-        "src": "Source: Beneath the Surface - Move-In / Move-Out, Master Check (Returned in time) · NSW Condition reports"
+        "src": "Source: Rental Move-In & Move-Out Condition Record (Full Edition), Trail Point (Returned in time) · NSW Condition reports"
       },
       {
         "zone": "Meters",
@@ -469,7 +478,7 @@ const PRODUCTS = {
         "how": "Photograph each meter with the reading, date and time visible. Send the readings to your suppliers.",
         "standard": "MoneyHelper (UK): take photos of the meters when you move in and give the opening readings to your energy supplier.",
         "tip": "Do the same on your last day, before you hand the keys back.",
-        "src": "Source: Beneath the Surface - Move-In / Move-Out, Keys & Meters · MoneyHelper Moving checklist"
+        "src": "Source: Rental Move-In & Move-Out Condition Record (Full Edition), Keys & Meters · MoneyHelper Moving checklist"
       },
       {
         "zone": "Deposit",
@@ -482,7 +491,7 @@ const PRODUCTS = {
         "how": "Check that you received the deposit scheme details and reference. In England, this must happen within 30 days. Check the rules where you live.",
         "standard": "UK Government (Tenancy deposit protection): your landlord or agent must put your deposit in a government-approved scheme within 30 days of getting it, and give you the required information within 30 days.",
         "tip": "Save the scheme's name and your reference in your phone contacts.",
-        "src": "Source: Beneath the Surface - Move-In / Move-Out, Master Check (Deposit protected) · UK Gov Deposit protection"
+        "src": "Source: Rental Move-In & Move-Out Condition Record (Full Edition), Trail Point (Deposit protected) · UK Gov Deposit protection"
       },
       {
         "zone": "Fair wear",
@@ -495,7 +504,7 @@ const PRODUCTS = {
         "how": "Compare changes at move-out with examples: faded curtains are wear, torn curtains are damage; traffic marks on carpet are wear, stains or burns are damage.",
         "standard": "NSW Government: tenants are not responsible for fair wear and tear, for example faded curtains, furniture indentations and traffic marks, or faded, chipped or cracked paint.",
         "tip": "Keep the move-in photos open side by side with the move-out ones.",
-        "src": "Source: Beneath the Surface - Move-In / Move-Out, Master Check (Fair wear and tear) · NSW Fair wear and tear"
+        "src": "Source: Rental Move-In & Move-Out Condition Record (Full Edition), Trail Point (Fair wear and tear) · NSW Fair wear and tear"
       },
       {
         "zone": "Final",
@@ -508,7 +517,7 @@ const PRODUCTS = {
         "how": "Ask for the final inspection date, clean and clear the home first, and bring your move-in report and photos. If you disagree with deductions, raise a dispute with the deposit scheme.",
         "standard": "Shelter England: try to be there if your landlord or agent does a check-out inspection, and raise a dispute with the scheme if you do not agree with deductions.",
         "tip": "Take your own move-out photos, with time stamps, before the inspection starts.",
-        "src": "Source: Beneath the Surface - Move-In / Move-Out, Master Check (Final inspection attended) · Shelter Inventory · Shelter Moving out"
+        "src": "Source: Rental Move-In & Move-Out Condition Record (Full Edition), Trail Point (Final inspection attended) · Shelter Inventory · Shelter Moving out"
       },
       {
         "zone": "Keys",
@@ -521,19 +530,19 @@ const PRODUCTS = {
         "how": "Count every key, remote and card against the move-in list and hand them all back, ideally with a written note of what you returned.",
         "standard": "MoneyHelper (UK): hand your keys back after the final inspection. Counting keys against the move-in list: professional practice.",
         "tip": "Photograph all the keys together on the day you return them.",
-        "src": "Source: Beneath the Surface - Move-In / Move-Out, Master Check (All keys returned) · MoneyHelper Moving checklist · Professional practice"
+        "src": "Source: Rental Move-In & Move-Out Condition Record (Full Edition), Trail Point (All keys returned) · MoneyHelper Moving checklist · Professional practice"
       }
     ]
   }
 };
 const BRIDGE_STILL = {
   "buyer": [
-    "<strong>The full 18-area Handover Sweep</strong>: alarms, gas and water valves, locks, every room, outside areas, meters, keys, agreed repairs, included items and cleanliness.",
-    "<strong>20 Master Checks</strong>, a room-by-room condition record, keys and meters, questions for the seller and a printable record."
+    "<strong>All 18 Hiding Places</strong>: alarms, gas and water valves, locks, every room, outside areas, meters, keys, agreed repairs, included items and cleanliness.",
+    "<strong>20 Trail Points</strong>, a room-by-room condition record, keys and meters, questions for the seller and a printable record."
   ],
   "owner": [
     "<strong>A Room-by-Room Condition Record</strong> that compares move-in with move-out for every item, plus Keys &amp; Meters that flags missing keys and readings still to take.",
-    "<strong>20 Master Checks, an 18-area Handover Sweep</strong>, 3-photo evidence, 12 cited steps and a printable record for your landlord, agent or deposit scheme."
+    "<strong>20 Trail Points, 18 Hiding Places</strong>, 3-photo evidence, 12 cited steps and a printable record for your landlord, agent or deposit scheme."
   ]
 };
 const BEHAVIOUR_FIRST = {
@@ -690,7 +699,7 @@ document.getElementById('saveResultsBtn').addEventListener('click', ()=>{
   const dateStr = new Date().toLocaleDateString(undefined, {year:'numeric',month:'long',day:'numeric'});
   const rowsFlag = flagItems.map(c=>'<div class="row flag"><strong>'+escHtml(c.title.replace(/\?$/,''))+'</strong><span>'+escHtml(c.how)+'</span><em>'+escHtml(c.src)+'</em></div>').join('') || '<p style="color:#6B7A93">Nothing flagged - every check today was already sorted.</p>';
   const rowsSafe = safeItems.map(c=>'<div class="row safe"><strong>'+escHtml(c.title.replace(/\?$/,''))+'</strong><span>'+escHtml(c.tip)+'</span></div>').join('') || '<p style="color:#6B7A93">Nothing marked sorted yet.</p>';
-  const html = '<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>My Day One, Last Day Taster - '+dateStr+'</title>'
+  const html = '<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>My Rental Move-In & Move-Out Condition Record Taster - '+dateStr+'</title>'
     + '<style>body{font-family:"Segoe UI",system-ui,-apple-system,sans-serif;background:#F7FAFD;color:#16243F;max-width:640px;margin:0 auto;padding:32px 20px;line-height:1.6}'
     + 'h1{font-size:1.5rem;margin:0 0 4px}p.sub{color:#6B7A93;margin:0 0 26px;font-size:14px}'
     + 'h2{font-size:1rem;text-transform:uppercase;letter-spacing:.06em;color:#6B7A93;margin:26px 0 10px}'
@@ -699,10 +708,10 @@ document.getElementById('saveResultsBtn').addEventListener('click', ()=>{
     + '.row strong{display:block;font-size:14.5px;margin-bottom:3px}.row span{font-size:13.5px;color:#44546F;display:block}.row em{font-size:12px;color:#6B7A93;display:block;margin-top:4px}'
     + '.cta{display:inline-block;margin-top:22px;background:linear-gradient(135deg,'+p.accent+','+p.accentDark+');color:#fff;font-weight:700;padding:13px 20px;border-radius:10px;text-decoration:none}'
     + 'footer{margin-top:30px;padding-top:16px;border-top:1px solid #C9D6E8;font-size:11.5px;color:#6B7A93}</style></head><body>'
-    + '<h1>My Day One, Last Day Taster: ' + p.label + '</h1><p class="sub">Saved '+dateStr+' &middot; Beneath the Surface by The Snag Tag</p>'
+    + '<h1>My Rental Move-In & Move-Out Condition Record Taster: ' + p.label + '</h1><p class="sub">Saved '+dateStr+' &middot; Beneath the Surface by The Snag Tag</p>'
     + '<h2>Check today</h2>' + rowsFlag
     + '<h2>Already sorted</h2>' + rowsSafe
-    + '<a class="cta" href="'+GUMROAD_URL+'" target="_blank" rel="noopener">Get the complete Move-In / Move-Out tool &rarr;</a>'
+    + '<a class="cta" href="'+GUMROAD_URL+'" target="_blank" rel="noopener">Get Rental Move-In & Move-Out Condition Record, the Full Edition &rarr;</a>'
     + '<footer>Educational general guidance from The Snag Tag, a NEBOSH &amp; OSHA trained HSE professional. Not legal advice. Saved locally to your device; nothing was sent anywhere.</footer>'
     + '</body></html>';
   const blob = new Blob([html], {type:'text/html'});
@@ -770,15 +779,15 @@ function renderResult(){
   document.getElementById('qwBody').textContent = qw.how;
 
   const bridgeBody = flagCount === 0
-    ? 'You\'re sorted on all ' + total + ' of today\'s checks. Day One, Last Day, the Full Edition, goes much further: an 18-area handover sweep, a room-by-room condition record that compares move-in with move-out, keys and meters, and a printable record.'
-    : 'Today\'s check found ' + flagCount + ' of the most commonly missed move-in and move-out gaps. Day One, Last Day, the Full Edition, helps you record every room, compare the condition item by item, and keep the evidence in one report.';
+    ? 'You\'re sorted on all ' + total + ' of today\'s checks. Rental Move-In & Move-Out Condition Record, the Full Edition, goes much further: 18 Hiding Places, a room-by-room condition record that compares move-in with move-out, keys and meters, and a printable record.'
+    : 'Today\'s check found ' + flagCount + ' of the most commonly missed move-in and move-out gaps. Rental Move-In & Move-Out Condition Record, the Full Edition, helps you record every room, compare the condition item by item, and keep the evidence in one report.';
   document.getElementById('bridgeBody').textContent = bridgeBody;
 
   const stillItems = BRIDGE_STILL[state.product] || [];
   document.getElementById('bridgeStillList').innerHTML = stillItems.map(li=>'<li>'+li+'</li>').join('');
 
   document.getElementById('proBtn').href = GUMROAD_URL;
-  document.getElementById('proBtn').textContent = 'Open Day One, Last Day - Full Edition →';
+  document.getElementById('proBtn').textContent = 'Open Rental Move-In & Move-Out Condition Record - Full Edition →';
 }
 
 function applyMode(m){
@@ -805,5 +814,6 @@ if(state.started && state.product && state.idx < CHECKS.length && !(state.answer
   show('screen-choose');
 }
 </script>
+<script>if("serviceWorker" in navigator){window.addEventListener("load",function(){navigator.serviceWorker.register("sw.js").catch(function(){});});}</script>
 </body>
 </html>
